@@ -1,0 +1,12 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.env*
+.streamlit/secrets.toml
+data/raw/
+data/processed/
+artifacts/
+*.zip
+.pytest_cache/
+.ipynb_checkpoints/
