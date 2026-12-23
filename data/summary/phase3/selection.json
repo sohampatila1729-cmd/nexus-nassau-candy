@@ -1,0 +1,23 @@
+{
+  "selected": "Mode average",
+  "regressor": "Linear regression",
+  "seed": 1729,
+  "tie_days": 0.01,
+  "train_groups": 3340,
+  "test_groups": 1723,
+  "test_lines": 3379,
+  "train_lines": 6710,
+  "bootstrap_days": [
+    0.0012107607828053478,
+    0.006608463780443148
+  ],
+  "excluded_long_train": 2,
+  "mode_means": {
+    "First Class": 2.187624750499002,
+    "Same Day": 0.04,
+    "Second Class": 3.223787167449139,
+    "Standard Class": 4.9911111111111115
+  },
+  "target": "dispatch_days_proxy",
+  "status": "Reconstructed order-to-dispatch days only"
+}

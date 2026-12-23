@@ -1,0 +1,35 @@
+{
+  "scored": 63,
+  "sparse": 91,
+  "candidates": [
+    {
+      "k": 2,
+      "silhouette": 0.31158388702166406,
+      "smallest": 21,
+      "eligible": true
+    },
+    {
+      "k": 3,
+      "silhouette": 0.29204403108805127,
+      "smallest": 13,
+      "eligible": true
+    },
+    {
+      "k": 4,
+      "silhouette": 0.3007652934888642,
+      "smallest": 1,
+      "eligible": false
+    },
+    {
+      "k": 5,
+      "silhouette": 0.33022505775042216,
+      "smallest": 1,
+      "eligible": false
+    }
+  ],
+  "k": 2,
+  "silhouette": 0.31158388702166406,
+  "persistent": 14,
+  "seed_ari": 0.9493199329983251,
+  "mode_nmi": 0.0012821766383918484
+}
