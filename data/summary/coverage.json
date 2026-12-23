@@ -1,0 +1,24 @@
+{
+  "lines": 10194,
+  "destinations": 654,
+  "rows": {
+    "train": 6710,
+    "test": 3379,
+    "purged": 105
+  },
+  "train_columns": 34,
+  "routes": 154,
+  "reviewable": 63,
+  "unit_weighted_km": 2015.9726146847224,
+  "train_missing_products": [],
+  "sources": {
+    "US": {
+      "url": "https://download.geonames.org/export/zip/US.zip",
+      "sha256": "e552ea1ac9ad80b5b0c441626beb08c3eee4156812166ff28998355f537e563c"
+    },
+    "CA": {
+      "url": "https://download.geonames.org/export/zip/CA.zip",
+      "sha256": "879507dce433b74f62ff78e0240a97fe4bd465c972044b08d35e2554f9fb3963"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+Product Name,Region,Ship Mode,groups,days,sd,mode_days,gap_days,screen
+SweeTARTS,Atlantic,Second Class,1,5.00000000,,3.23116090,1.76883910,Sparse
+Everlasting Gobstopper,Interior,Standard Class,1,6.00000000,,4.99576271,1.00423729,Sparse
+Fizzy Lifting Drinks,Interior,Standard Class,1,6.00000000,,4.99576271,1.00423729,Sparse
+Hair Toffee,Pacific,Standard Class,1,6.00000000,,4.99576271,1.00423729,Sparse
+Fun Dip,Atlantic,Standard Class,1,6.00000000,,4.99576271,1.00423729,Sparse
+Hair Toffee,Pacific,First Class,1,3.00000000,,2.18742138,0.81257862,Sparse
+Laffy Taffy,Interior,First Class,1,3.00000000,,2.18742138,0.81257862,Sparse
+Fizzy Lifting Drinks,Interior,First Class,1,3.00000000,,2.18742138,0.81257862,Sparse
+Laffy Taffy,Atlantic,Standard Class,4,5.75000000,1.25830574,4.99576271,0.75423729,Sparse
+Kazookles,Gulf,First Class,4,2.75000000,0.50000000,2.18742138,0.56257862,Sparse
+Wonka Gum,Gulf,First Class,4,2.75000000,0.50000000,2.18742138,0.56257862,Sparse
+Wonka Gum,Gulf,Second Class,8,3.75000000,1.48804762,3.23116090,0.51883910,Sparse
+Laffy Taffy,Gulf,Standard Class,2,5.50000000,0.70710678,4.99576271,0.50423729,Sparse
+Wonka Bar - Milk Chocolate,Interior,Second Class,79,3.69620253,1.19136240,3.23116090,0.46504164,Reviewable
+Kazookles,Pacific,First Class,5,2.60000000,0.89442719,2.18742138,0.41257862,Sparse
+Lickable Wallpaper,Pacific,Standard Class,19,5.36842105,1.06513047,4.99576271,0.37265834,Sparse
+Lickable Wallpaper,Pacific,First Class,8,2.50000000,0.75592895,2.18742138,0.31257862,Sparse
+Kazookles,Interior,First Class,2,2.50000000,0.70710678,2.18742138,0.31257862,Sparse
+Wonka Gum,Pacific,Same Day,3,0.33333333,0.57735027,0.04511278,0.28822055,Sparse
+Wonka Gum,Interior,Second Class,4,3.50000000,1.29099445,3.23116090,0.26883910,Sparse
+SweeTARTS,Atlantic,Standard Class,4,5.25000000,0.95742711,4.99576271,0.25423729,Sparse
+Kazookles,Atlantic,First Class,5,2.40000000,0.54772256,2.18742138,0.21257862,Sparse
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Second Class,79,3.44303797,1.17393526,3.23116090,0.21187708,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Interior,First Class,48,2.37500000,0.78888556,2.18742138,0.18757862,Reviewable
+Lickable Wallpaper,Atlantic,Second Class,5,3.40000000,1.34164079,3.23116090,0.16883910,Sparse
+Wonka Bar -Scrumdiddlyumptious,Pacific,Second Class,121,3.39669421,1.23476947,3.23116090,0.16553332,Reviewable
+Wonka Gum,Interior,First Class,9,2.33333333,0.86602540,2.18742138,0.14591195,Sparse
+Wonka Bar - Fudge Mallows,Interior,First Class,46,2.32608696,0.76170417,2.18742138,0.13866557,Reviewable
+Wonka Bar - Fudge Mallows,Pacific,Standard Class,286,5.12937063,1.00910467,4.99576271,0.13360792,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Atlantic,First Class,75,2.32000000,0.64010134,2.18742138,0.13257862,Reviewable
+Wonka Bar - Milk Chocolate,Pacific,Same Day,25,0.16000000,0.37416574,0.04511278,0.11488722,Sparse
+Wonka Bar - Nutty Crunch Surprise,Interior,First Class,54,2.29629630,0.71716501,2.18742138,0.10887491,Reviewable
+Wonka Bar - Nutty Crunch Surprise,Interior,Second Class,87,3.33333333,1.19754270,3.23116090,0.10217244,Reviewable
+Wonka Bar - Milk Chocolate,Gulf,Standard Class,157,5.09554140,1.00500950,4.99576271,0.09977869,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Atlantic,First Class,93,2.27956989,0.66537978,2.18742138,0.09214851,Reviewable
+Wonka Bar - Milk Chocolate,Pacific,Standard Class,341,5.08504399,1.06899310,4.99576271,0.08928128,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Interior,First Class,44,2.27272727,0.81735923,2.18742138,0.08530589,Reviewable
+Wonka Bar - Nutty Crunch Surprise,Pacific,Same Day,25,0.12000000,0.33166248,0.04511278,0.07488722,Sparse
+Wonka Bar - Nutty Crunch Surprise,Interior,Same Day,17,0.11764706,0.33210558,0.04511278,0.07253428,Sparse
+Wonka Bar - Milk Chocolate,Gulf,First Class,51,2.25490196,0.84482276,2.18742138,0.06748058,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Gulf,Same Day,9,0.11111111,0.33333333,0.04511278,0.06599833,Sparse
+Wonka Gum,Atlantic,First Class,8,2.25000000,0.70710678,2.18742138,0.06257862,Sparse
+Wonka Bar - Fudge Mallows,Pacific,Same Day,28,0.10714286,0.31497039,0.04511278,0.06203008,Sparse
+Wonka Bar - Nutty Crunch Surprise,Pacific,Standard Class,284,5.04929577,1.03184260,4.99576271,0.05353306,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Interior,Standard Class,244,5.04918033,0.98006852,4.99576271,0.05341762,Reviewable
+Wonka Bar - Nutty Crunch Surprise,Gulf,Standard Class,153,5.03921569,1.03797851,4.99576271,0.04345297,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Pacific,Same Day,36,0.08333333,0.28030596,0.04511278,0.03822055,Reviewable
+Wonka Bar - Fudge Mallows,Atlantic,First Class,85,2.22352941,0.76183473,2.18742138,0.03610803,Reviewable
+Wonka Bar - Milk Chocolate,Pacific,Second Class,108,3.25925926,1.24832875,3.23116090,0.02809836,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Interior,Second Class,66,3.25757576,1.23176679,3.23116090,0.02641486,Reviewable
+Wonka Bar - Milk Chocolate,Atlantic,Second Class,86,3.25581395,1.19001776,3.23116090,0.02465306,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Pacific,Standard Class,345,5.01449275,1.00424613,4.99576271,0.01873004,Reviewable
+Wonka Bar - Milk Chocolate,Interior,Standard Class,258,5.00775194,0.99411595,4.99576271,0.01198923,Reviewable
+Wonka Bar - Fudge Mallows,Gulf,Second Class,50,3.24000000,1.11684687,3.23116090,0.00883910,Reviewable
+Wonka Bar - Milk Chocolate,Interior,First Class,67,2.19402985,0.76354052,2.18742138,0.00660847,Reviewable
+Fizzy Lifting Drinks,Atlantic,Standard Class,1,5.00000000,,4.99576271,0.00423729,Sparse
+Kazookles,Atlantic,Standard Class,21,5.00000000,1.04880885,4.99576271,0.00423729,Sparse
+Fizzy Lifting Drinks,Gulf,Standard Class,1,5.00000000,,4.99576271,0.00423729,Sparse
+Wonka Gum,Pacific,Standard Class,11,5.00000000,0.89442719,4.99576271,0.00423729,Sparse
+Fizzy Lifting Drinks,Pacific,Standard Class,1,5.00000000,,4.99576271,0.00423729,Sparse
+Wonka Bar - Triple Dazzle Caramel,Interior,Same Day,23,0.04347826,0.20851441,0.04511278,-0.00163452,Sparse
+Wonka Bar - Milk Chocolate,Atlantic,First Class,65,2.18461538,0.74775304,2.18742138,-0.00280600,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Pacific,Standard Class,314,4.98726115,1.04522197,4.99576271,-0.00850157,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Interior,Second Class,72,3.22222222,1.14106723,3.23116090,-0.00893867,Reviewable
+Wonka Bar - Milk Chocolate,Gulf,Second Class,59,3.22033898,1.13057502,3.23116090,-0.01082191,Reviewable
+Wonka Bar - Nutty Crunch Surprise,Gulf,First Class,34,2.17647059,0.79660599,2.18742138,-0.01095080,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Pacific,Same Day,33,0.03030303,0.17407766,0.04511278,-0.01480975,Reviewable
+Wonka Bar - Milk Chocolate,Atlantic,Standard Class,329,4.97872340,1.01038972,4.99576271,-0.01703931,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Interior,Standard Class,246,4.97560976,0.99765778,4.99576271,-0.02015296,Reviewable
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Standard Class,243,4.97530864,0.96177318,4.99576271,-0.02045407,Reviewable
+Wonka Gum,Pacific,First Class,6,2.16666667,0.75277265,2.18742138,-0.02075472,Sparse
+Wonka Bar - Nutty Crunch Surprise,Interior,Standard Class,227,4.97356828,1.00406565,4.99576271,-0.02219443,Reviewable
+Wonka Bar - Fudge Mallows,Gulf,Standard Class,143,4.95804196,1.02692023,4.99576271,-0.03772075,Reviewable
+Wonka Bar - Fudge Mallows,Atlantic,Standard Class,270,4.95555556,1.02653759,4.99576271,-0.04020716,Reviewable
+Lickable Wallpaper,Pacific,Same Day,1,0.00000000,,0.04511278,-0.04511278,Sparse
+Wonka Gum,Atlantic,Same Day,1,0.00000000,,0.04511278,-0.04511278,Sparse
+Wonka Gum,Gulf,Same Day,1,0.00000000,,0.04511278,-0.04511278,Sparse
+Wonka Gum,Interior,Same Day,2,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Same Day,27,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Triple Dazzle Caramel,Gulf,Same Day,12,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Same Day,23,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar -Scrumdiddlyumptious,Interior,Same Day,14,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Same Day,22,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Nutty Crunch Surprise,Gulf,Same Day,12,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Hair Toffee,Gulf,Same Day,1,0.00000000,,0.04511278,-0.04511278,Sparse
+Kazookles,Gulf,Same Day,2,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Kazookles,Atlantic,Same Day,2,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Laffy Taffy,Atlantic,Same Day,1,0.00000000,,0.04511278,-0.04511278,Sparse
+Lickable Wallpaper,Interior,Same Day,1,0.00000000,,0.04511278,-0.04511278,Sparse
+Lickable Wallpaper,Atlantic,Same Day,2,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Fudge Mallows,Interior,Same Day,20,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Kazookles,Pacific,Same Day,2,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Fudge Mallows,Atlantic,Same Day,18,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Milk Chocolate,Gulf,Same Day,14,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Fudge Mallows,Gulf,Same Day,14,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Milk Chocolate,Interior,Same Day,21,0.00000000,0.00000000,0.04511278,-0.04511278,Sparse
+Wonka Bar - Milk Chocolate,Atlantic,Same Day,30,0.00000000,0.00000000,0.04511278,-0.04511278,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Gulf,Standard Class,159,4.94968553,1.02376039,4.99576271,-0.04607718,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Gulf,First Class,36,2.13888889,0.79831171,2.18742138,-0.04853249,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Pacific,First Class,83,2.13253012,0.82300882,2.18742138,-0.05489126,Reviewable
+Wonka Bar - Milk Chocolate,Pacific,First Class,78,2.12820513,0.81158774,2.18742138,-0.05921626,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Standard Class,270,4.93333333,1.05393580,4.99576271,-0.06242938,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Gulf,Second Class,48,3.16666667,1.20871540,3.23116090,-0.06449423,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Standard Class,297,4.92592593,1.06284036,4.99576271,-0.06983679,Reviewable
+Wonka Bar - Fudge Mallows,Atlantic,Second Class,82,3.15853659,1.17030662,3.23116090,-0.07262431,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Second Class,96,3.15625000,1.17274420,3.23116090,-0.07491090,Reviewable
+Lickable Wallpaper,Atlantic,First Class,9,2.11111111,0.78173596,2.18742138,-0.07631027,Sparse
+Wonka Bar - Fudge Mallows,Pacific,First Class,64,2.10937500,0.75838566,2.18742138,-0.07804638,Reviewable
+Wonka Bar - Nutty Crunch Surprise,Atlantic,First Class,65,2.10769231,0.73150267,2.18742138,-0.07972908,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Gulf,Standard Class,166,4.89759036,0.96376483,4.99576271,-0.09817235,Reviewable
+Wonka Bar - Fudge Mallows,Interior,Standard Class,221,4.89592760,0.95490679,4.99576271,-0.09983511,Reviewable
+Wonka Bar - Fudge Mallows,Interior,Second Class,61,3.13114754,1.20381906,3.23116090,-0.10001336,Reviewable
+Wonka Bar - Fudge Mallows,Gulf,First Class,36,2.08333333,0.76997217,2.18742138,-0.10408805,Reviewable
+Wonka Gum,Pacific,Second Class,8,3.12500000,1.24642345,3.23116090,-0.10616090,Sparse
+Kazookles,Gulf,Standard Class,9,4.88888889,1.16666667,4.99576271,-0.10687382,Sparse
+Wonka Bar - Nutty Crunch Surprise,Pacific,First Class,93,2.07526882,0.81075058,2.18742138,-0.11215257,Reviewable
+Wonka Bar - Fudge Mallows,Pacific,Second Class,103,3.10679612,1.21197150,3.23116090,-0.12436478,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Gulf,Second Class,52,3.09615385,1.07118434,3.23116090,-0.13500705,Reviewable
+Kazookles,Pacific,Standard Class,14,4.85714286,1.02710518,4.99576271,-0.13861985,Sparse
+Wonka Bar -Scrumdiddlyumptious,Pacific,First Class,92,2.03260870,0.76245824,2.18742138,-0.15481269,Reviewable
+Wonka Bar - Triple Dazzle Caramel,Pacific,Second Class,107,3.07476636,1.13852714,3.23116090,-0.15639454,Reviewable
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Second Class,96,3.07291667,1.16297976,3.23116090,-0.15824423,Reviewable
+Wonka Gum,Gulf,Standard Class,12,4.83333333,1.11464086,4.99576271,-0.16242938,Sparse
+Wonka Bar - Nutty Crunch Surprise,Gulf,Second Class,52,3.05769231,1.10991011,3.23116090,-0.17346859,Reviewable
+Fizzy Lifting Drinks,Atlantic,First Class,1,2.00000000,,2.18742138,-0.18742138,Sparse
+Laffy Taffy,Atlantic,First Class,1,2.00000000,,2.18742138,-0.18742138,Sparse
+Lickable Wallpaper,Interior,First Class,1,2.00000000,,2.18742138,-0.18742138,Sparse
+Lickable Wallpaper,Gulf,First Class,1,2.00000000,,2.18742138,-0.18742138,Sparse
+Wonka Bar - Nutty Crunch Surprise,Pacific,Second Class,81,3.02469136,1.17234070,3.23116090,-0.20646954,Reviewable
+Wonka Gum,Interior,Standard Class,14,4.78571429,0.89258238,4.99576271,-0.21004843,Sparse
+Wonka Bar -Scrumdiddlyumptious,Gulf,First Class,35,1.97142857,0.78537044,2.18742138,-0.21599281,Reviewable
+Lickable Wallpaper,Gulf,Second Class,3,3.00000000,1.00000000,3.23116090,-0.23116090,Sparse
+SweeTARTS,Pacific,Second Class,1,3.00000000,,3.23116090,-0.23116090,Sparse
+SweeTARTS,Interior,Second Class,1,3.00000000,,3.23116090,-0.23116090,Sparse
+Wonka Gum,Atlantic,Second Class,3,3.00000000,1.00000000,3.23116090,-0.23116090,Sparse
+Fun Dip,Gulf,Second Class,1,3.00000000,,3.23116090,-0.23116090,Sparse
+Wonka Gum,Atlantic,Standard Class,24,4.75000000,0.98907071,4.99576271,-0.24576271,Sparse
+Lickable Wallpaper,Atlantic,Standard Class,18,4.72222222,0.75190390,4.99576271,-0.27354049,Sparse
+SweeTARTS,Interior,Standard Class,3,4.66666667,1.15470054,4.99576271,-0.32909605,Sparse
+Kazookles,Interior,Standard Class,7,4.57142857,0.78679579,4.99576271,-0.42433414,Sparse
+Nerds,Atlantic,Standard Class,4,4.50000000,0.57735027,4.99576271,-0.49576271,Sparse
+Lickable Wallpaper,Interior,Standard Class,8,4.50000000,0.75592895,4.99576271,-0.49576271,Sparse
+Kazookles,Gulf,Second Class,3,2.66666667,1.15470054,3.23116090,-0.56449423,Sparse
+Kazookles,Atlantic,Second Class,8,2.62500000,1.06066017,3.23116090,-0.60616090,Sparse
+Kazookles,Pacific,Second Class,8,2.62500000,0.91612538,3.23116090,-0.60616090,Sparse
+Kazookles,Interior,Second Class,2,2.50000000,0.70710678,3.23116090,-0.73116090,Sparse
+Lickable Wallpaper,Pacific,Second Class,6,2.50000000,0.83666003,3.23116090,-0.73116090,Sparse
+Lickable Wallpaper,Gulf,Standard Class,5,4.20000000,0.44721360,4.99576271,-0.79576271,Sparse
+Lickable Wallpaper,Interior,Second Class,5,2.40000000,0.54772256,3.23116090,-0.83116090,Sparse
+Hair Toffee,Atlantic,Standard Class,1,4.00000000,,4.99576271,-0.99576271,Sparse
+Everlasting Gobstopper,Gulf,Standard Class,1,4.00000000,,4.99576271,-0.99576271,Sparse
+Laffy Taffy,Pacific,Standard Class,1,4.00000000,,4.99576271,-0.99576271,Sparse
+Everlasting Gobstopper,Pacific,First Class,1,1.00000000,,2.18742138,-1.18742138,Sparse
+Fun Dip,Interior,Second Class,1,2.00000000,,3.23116090,-1.23116090,Sparse
