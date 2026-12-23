@@ -1,0 +1,65 @@
+{
+  "lines": 10194,
+  "timing_groups": 5111,
+  "matched_extras": 313,
+  "padded": 449,
+  "conflicts": 6,
+  "units": 38654,
+  "sales_cents": 14178363,
+  "cost_cents": 4834083,
+  "profit_cents": 9344280,
+  "later_same_day_groups": 217,
+  "later_zero_groups": 206,
+  "source_sha256": "6ae9208e77ce410e90073b19813d29f89853ce9f3cce43d41f9643781696e94f",
+  "timing_status": "Unverified reconstructed dispatch intervals",
+  "offset_hypothesis_days": 2000,
+  "order_ids": 8549,
+  "matching_lines": 620,
+  "review_lines": 3348,
+  "multi_destination_groups": 2,
+  "over_week_lines": 4,
+  "over_week_groups": 2,
+  "canadian_prefixes": 200,
+  "raw_min": 904,
+  "raw_max": 1642,
+  "excluding_extra_matches": {
+    "units_count": 37667,
+    "sales_cents": 13828412,
+    "cost_cents": 4720771,
+    "profit_cents": 9107641
+  },
+  "modes": [
+    {
+      "mode": "Same Day",
+      "lines": 547,
+      "groups": 266,
+      "median": 0.0,
+      "minimum": 0,
+      "maximum": 1
+    },
+    {
+      "mode": "First Class",
+      "lines": 1548,
+      "groups": 795,
+      "median": 2.0,
+      "minimum": 1,
+      "maximum": 4
+    },
+    {
+      "mode": "Second Class",
+      "lines": 1979,
+      "groups": 982,
+      "median": 3.0,
+      "minimum": 1,
+      "maximum": 5
+    },
+    {
+      "mode": "Standard Class",
+      "lines": 6120,
+      "groups": 3068,
+      "median": 5.0,
+      "minimum": 3,
+      "maximum": 11
+    }
+  ]
+}
